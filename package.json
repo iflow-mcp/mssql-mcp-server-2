@@ -1,11 +1,11 @@
 {
-  "name": "mssql-mcp-server",
+  "name": "@iflow-mcp/mssql-mcp-server",
   "version": "0.1.0",
   "description": "MCP server for connecting to MSSQL databases",
   "type": "module",
   "main": "build/src/index.js",
   "bin": {
-    "mssql-mcp-server": "build/src/index.js"
+    "mssql-mcp-server": "build/src/stdio-server.js"
   },
   "scripts": {
     "build": "tsc && chmod +x build/src/index.js",
